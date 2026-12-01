@@ -517,6 +517,7 @@ button { font: inherit; }
 .site-header .d3-nav { border-bottom: 0; }
 .d3-nav nav a[aria-current="page"] { color: var(--ink); box-shadow: inset 0 -1px 0 var(--ink); }
 .d3-resume { white-space: nowrap; }
+.d3-resume[aria-current="page"] { color: var(--ink); }
 .container { width: min(1120px, 100% - 64px); margin-inline: auto; }
 .site-main { min-height: 60vh; }
 .site-footer {
@@ -575,7 +576,7 @@ button { font: inherit; }
 }
 .breadcrumb a { border-bottom: 1px solid transparent; }
 .breadcrumb a:hover { color: var(--rose); border-color: var(--rose); }
-.breadcrumb span { color: #9aaba8; }
+.breadcrumb span { color: #5f6d6f; }
 
 .meta-grid {
   display: grid;
@@ -767,7 +768,7 @@ button { font: inherit; }
 .skill-group { padding: 20px; border-radius: 16px; background: var(--sage); }
 .skill-group:nth-child(2) { background: var(--sky); }
 .skill-group:nth-child(3) { background: var(--blush); }
-.skill-group h3 { margin: 0 0 10px; font-family: var(--font-mono); font-size: 8px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.skill-group h3 { margin: 0 0 10px; font-family: var(--font-mono); font-size: 8px; letter-spacing: .08em; text-transform: uppercase; color: #3f4a4c; }
 .skill-group p { margin: 0; font-size: 13px; line-height: 1.7; color: #384548; }
 .community { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
 .community-card { padding: 22px; border-radius: 18px; background: var(--butter); }
@@ -816,6 +817,7 @@ button { font: inherit; }
 .notfound p { max-width: 44ch; margin: 18px 0 0; font-size: 15.5px; line-height: 1.7; color: #465456; }
 .notfound pre { margin: 24px 0; padding: 16px 18px; border: 1px solid rgba(30,40,42,.15); border-radius: 12px; background: rgba(255,255,255,.55); font-family: var(--font-mono); font-size: 10px; line-height: 1.8; color: #3f4b4d; overflow-x: auto; }
 .notfound .actions { display: flex; gap: 18px; flex-wrap: wrap; margin-top: 22px; }
+.notfound .btn-quiet { color: #3f4a4c; }
 
 /* Shared editorial callout on inner pages */
 .page-cta { padding: clamp(50px, 6vw, 76px) 0; border-top: 1px solid var(--rule); }

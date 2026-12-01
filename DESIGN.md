@@ -2,7 +2,7 @@
 
 **Subject:** Subrat Ojha — backend / Java software developer, Hyderabad  
 **Niche:** software-engineer portfolios with a backend and systems focus  
-**Status:** round-2 minimal mockups ready · **direction pending (D1 / D2 / D3)** · no production pages built yet  
+**Status:** **D3 — Soft Systems selected** · full site built · ready for review  
 **Research date:** 01 December 2026
 
 ---
@@ -321,6 +321,42 @@ Mixing is allowed: D2's type and layout with D3's pastel work cards is the obvio
 
 The A/B/C mockups remain in [`mockups.html`](mockups.html) for reference only. They are not the current recommendation.
 
+## 5a. Selected direction — D3 Soft Systems
+
+D3 was chosen. The production site is built from the same DNA: cool white paper, Outfit display type, Inter body copy, JetBrains Mono labels, rose accent, and pastel cards for work and community. The full site lives at [`index.html`](index.html).
+
+### Final tokens
+
+| Token | Value | Use |
+|---|---|---|
+| Paper | `#F6FAFA` | Page background |
+| Ink | `#1E282A` | Headings and body |
+| Muted | `#5F6D6F` | Secondary text and labels |
+| Rule | `#DDE8E6` | Hairlines and section borders |
+| Rose | `#B24B58` | Accent, links, eyebrow dots |
+| Rose deep | `#9E3F4C` | Accent on light pastel surfaces |
+| Sky | `#DEEBF1` | Hero card, diagrams, one card |
+| Blush | `#F1DFE2` | Work card, callouts |
+| Sage | `#E2E9E0` | Work card, skills |
+| Butter | `#F6EDC8` | Highlight, next-case card |
+| Mint | `#DFEEE6` | Status / supporting surfaces |
+| Lilac | `#E9E5F2` | Supporting surfaces |
+
+**Type.** Outfit 300–700 for display and headings; Inter 400–700 for body and UI; JetBrains Mono 400 for labels, metadata, and code. H1 `clamp(52px, 7vw, 86px)` / .94 / −.045em. Body 15.5–17px / 1.7. Labels 8.5px uppercase with .1em tracking.
+
+**Spacing.** 8px base. Section padding `clamp(52px, 6vw, 78px)`. Container `min(1120px, 100% - 64px)`. Card padding 23–26px. Radii 18–24px on cards, pills for primary buttons. Max reading measure 60–62ch.
+
+**Rules.**
+- One rose accent; pastels are surfaces, not decoration.
+- Cards only where they group evidence: work, skills, community.
+- H1/H2 always Outfit; body always Inter; labels always mono.
+- Hairline rules between sections; no heavy shadows.
+- Icons are 1.5px line drawings; no stock art, no emoji.
+- Every page has the same header, footer, skip link, and focus ring.
+- Case studies use the left-label / right-content grid and an explicit flow diagram.
+
+**Accessibility.** WCAG AA contrast checked with axe on every page; reduced-motion respected; skip link and focus states; semantic headings and landmarks; external links open in new tabs with `rel="noopener"`.
+
 ## 6. What gets built after the choice
 
 No production page is built until a direction is picked. Once picked, this document gets a **final token section** and the build starts:
@@ -346,7 +382,7 @@ No production page is built until a direction is picked. Once picked, this docum
 
 ### Open questions before build
 
-1. Which direction — **D1, D2, D3**, or a named mix?
+1. ~~Which direction — D1, D2, D3, or a named mix?~~ **Answered: D3.**
 2. Should the phone number from the résumé appear publicly, or email only? (Recommendation: email only on the site; phone stays in the PDF.)
 3. Keep the professional project name **Danni** public? It is already on the résumé; assumed yes.
 4. Do you want a writing/blog section? Not in the résumé; currently excluded.
@@ -369,4 +405,4 @@ No production page is built until a direction is picked. Once picked, this docum
 | 09 | [stefanjudis.com](https://www.stefanjudis.com) | Statement headline, grid texture, clear content split | [fold](research/screenshots/stefan-judis-fold.png) · [full](research/screenshots/stefan-judis-full.png) |
 | 10 | [michellebarker.co.uk](https://michellebarker.co.uk) | Hand-drawn craft, serif body, white-space luxury | [fold](research/screenshots/michelle-barker-fold.png) · [full](research/screenshots/michelle-barker-full.png) |
 
-**Next step:** open [`minimal-3.html`](minimal-3.html), compare D1 / D2 / D3, and reply with a choice or a mix.
+**Next step:** review the built site at [`index.html`](index.html), then send copy/design notes or a deployment target.
